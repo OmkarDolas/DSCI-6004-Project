@@ -1,0 +1,43 @@
+# Medibot – Retrieval-Augmented Medical Chatbot
+
+## 1. Project Overview
+Medibot is a Retrieval-Augmented Generation (RAG) based chatbot designed to answer medical-related questions using a custom document knowledge base. The system combines semantic search with a local Large Language Model (LLM) to generate accurate, context-grounded responses.
+
+This project is intended **strictly for academic and research purposes** and is **not a substitute for professional medical advice**.
+
+---
+
+## 2. Key Features
+- Retrieval-Augmented Generation (RAG) architecture
+- FAISS vector database for efficient semantic search
+- HuggingFace SentenceTransformer embeddings
+- Local LLM inference using HuggingFace models
+- ChatGPT-style interactive user interface using Streamlit
+- Source document traceability
+
+---
+
+## 3. Technologies Used
+- Python
+- LangChain
+- HuggingFace Transformers
+- Sentence-Transformers
+- FAISS
+- Streamlit
+
+---
+
+## 4. System Requirements
+- Python 3.9 or later
+- Windows / macOS / Linux
+- Minimum 8 GB RAM (CPU-based inference supported)
+- Internet connection (for initial model download)
+
+---
+
+## 5. Installation Instructions
+
+### 5.1 Clone the Repository
+```bash
+git clone https://github.com/USERNAME/REPOSITORY_NAME.git
+cd REPOSITORY_NAME
